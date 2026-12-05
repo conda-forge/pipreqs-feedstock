@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
-  sha256: f33298d235ff76def369cb9a3594d084d9badc70cebba1e8cb271fcd4fdc0183
+  version: "0.6.0"
+  sha256: 2dd4096306ff076cc7fa8d4a7bfee7d7e690b9d9c92cb93b261bcbf98e018c6c
 
 package:
   name: pipreqs
